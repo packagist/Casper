@@ -968,7 +968,7 @@ html.gh-navigation-open {
 .post-card-image-link::after {
     content: "";
     display: block;
-    padding-bottom: 55%;
+    padding-bottom: 52.5%; /* 1.905:1, the ratio of our feature images (2400x1260) */
 }
 
 .post-card[class*="post-access-"] .post-card-image-link::after {
@@ -1200,6 +1200,7 @@ make sure this only happens on large viewports / desktop-ish devices.
     .post-card-large .post-card-image-link {
         position: relative;
         grid-column: span 2;
+        align-self: start; /* keep the image ratio when the title column is taller */
         margin-bottom: 0;
     }
 
